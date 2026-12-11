@@ -25,8 +25,9 @@ If you're interested in using them otherwise, please contact me at: ![](EmailAdd
 
 ## To Do List
 
- *	[The Kernel in the Guided Image Filter](https://dsp.stackexchange.com/questions/42415).  
-	Try again using the equations in [Guided Image Filtering](https://www.scribd.com/document/421510148/Guided-Image-Filtering).
+ *	[Extracting Signal from Data Using Otsu Thresholding](https://dsp.stackexchange.com/questions/56283).  
+	Try to generate similar cases and work by optimization of the area.
+ *  [FFT Bin Estimation - Quadratic Interpolation Equation Differences](https://math.stackexchange.com/questions/4653889).
  *	[Estimate Instantaneous Frequency Using LMS Algorithm](https://dsp.stackexchange.com/questions/63886).  
 	Check if it works for really low frequencies.
  *	[Sequential Form of the Least Squares Estimator for Linear Least Squares Model](https://dsp.stackexchange.com/questions/54730).  
